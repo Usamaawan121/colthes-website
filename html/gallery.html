@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="../css/gallery.css">
+</head>
+<body>
+    <!-- navbar -->
+    <header>
+        <nav>
+            <!-- logo -->
+            <a class="box_0" href="./index.html">
+                <p class="logo_name">Aura & Attire</p>
+            </a>
+
+            <!-- navigation menu -->
+            <div class="menu" id="menuList">
+                <div class="box"><a href="../html/about.html">
+                        <p>Home</p>
+                    </a></div>
+                <div class="box"><a href="../html/about.html">
+                        <p>About</p>
+                    </a></div>
+                <div class="box"><a href="../html/summer.html">
+                        <p>Summer</p>
+                    </a></div>
+                <div class="box"><a href="../html/gallery.html">
+                        <p>Gallery</p>
+                    </a></div>
+                <div class="box"><a href="../html/new arrival.html">
+                        <p>New Arrival</p>
+                    </a></div>
+                <div class="box"><a href="../html/fragranc.html">
+                        <p>Fragrances</p>
+                    </a></div>
+                <div class="box"><a href="../html/feedback.html">
+                        <p>Feedback</p>
+                    </a></div>
+                <button><a style="color: black;" href="./signup.html">Join Now</a></button>
+            </div>
+
+            <!-- menu button -->
+            <div class="menu_icon" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- navbar end -->
+
+    <!-- pictures -->
+    <div class="gallery-container">
+        <h1 class="gallery-title" style="color: black;  margin-bottom: 25px;">Picture Gallery</h1>
+
+      <!-- Filter Buttons -->
+<div class="filter-buttons">
+    <button class="filter-btn" onclick="filterImages('all')">All</button>
+    <button class="filter-btn" onclick="filterImages('eid')">EID</button>
+    <button class="filter-btn" onclick="filterImages('festival')">FESTIVAL</button>
+    <button class="filter-btn" onclick="filterImages('winter')">WINTER</button>
+</div>
+
+<!-- Gallery -->
+<div class="card-container">
+
+    <!-- Cards 1-4: Show always in All -->
+    <div class="card all"><img src="../pics/G1.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card all"><img src="../pics/G2.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card all"><img src="../pics/G3.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card all"><img src="../pics/G4.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+
+    <!-- Cards 5–8: EID -->
+    <div class="card eid"><img src="../pics/g5.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card eid"><img src="../pics/g6.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card eid"><img src="../pics/g7.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card eid"><img src="../pics/g8.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+
+    <!-- Cards 9–12: FESTIVAL -->
+    <div class="card festival"><img src="../pics/g9.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card festival"><img src="../pics/g10.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card festival"><img src="../pics/g11.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card festival"><img src="../pics/g12.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+
+    <!-- Cards 13–16: WINTER -->
+    <div class="card winter"><img src="../pics/g13.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card winter"><img src="../pics/g14.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card winter"><img src="../pics/g15.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+    <div class="card winter"><img src="../pics/g16.webp"><div class="card-content"><a href="#" class="btn">Rs $ 99</a></div></div>
+
+</div>
+
+
+
+  <!-- footer -->
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-section about">
+      <h3>Ideas</h3>
+      <p>Your trusted destination for stylish, sustainable women’s clothing crafted with care and passion.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+
+          <div class="footer-section links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="./html/about.html">About Us</a></li>
+        <li><a href="./html/new arrival.html">New Arrivals </a></li>
+        <li><a href="./html/feedback.html">Feedback</a></li>
+        <li><a href="./html/signup.html">Signup</a></li>
+      </ul>
+    </div>
+
+
+    <div class="footer-section customer-service">
+      <h4>Customer Service</h4>
+      <ul>
+        <li><a href="#">Shipping & Returns</a></li>
+        <li><a href="#">Size Guide</a></li>
+        <li><a href="#">Payment Methods</a></li>
+        <li><a href="#">Order Tracking</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section newsletter">
+      <h4>Subscribe to Our Newsletter</h4>
+      <form action="#" method="post" class="newsletter-form">
+        <input type="email" name="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Ideas. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome CDN for social icons -->
+<script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+
+
+
+ <script src="../javascript/gallery.js"></script>
+</body>
+</html>

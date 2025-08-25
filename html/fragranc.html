@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fragrance Products</title>
+    <link rel="stylesheet" href="../css/fragranc.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <!-- Logo -->
+      <a class="box_0" href="./index.html">
+        <p class="logo_name">Aura & Attire</p>
+      </a>
+
+      <!-- Menu -->
+      <div class="menu" id="menuList">
+        <div class="box"><a href="../html/about.html"><p>Home</p></a></div>
+        <div class="box"><a href="../html/about.html"><p>About</p></a></div>
+        <div class="box"><a href="../html/summer.html"><p>Summer</p></a></div>
+        <div class="box"><a href="../html/gallery.html"><p>Gallery</p></a></div>
+        <div class="box"><a href="../html/new arrival.html"><p>New Arrival</p></a></div>
+        <div class="box"><a href="../html/fragranc.html"><p>Fragrances</p></a></div>
+        <div class="box"><a href="../html/feedback.html"><p>Feedback</p></a></div>
+        <button><a style="color: black;" href="./signup.html">Join Now</a></button>
+      </div>
+
+      <!-- Menu Button -->
+      <div class="menu_icon" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Carousel -->
+  <section class="carousel-container">
+  <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img
+          src="../pics/f carosel.jpeg"
+          class="d-block w-100"
+          alt="Fragrance Banner"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Section Title -->
+  <section class="title-section">
+    <h1>Our Fragrance Collection</h1>
+  </section>
+
+  <!-- Circle Cards -->
+  <section class="circle-card-row">
+    <div class="circle-card"><img src="../pics/frag1.avif" alt="Fragrance 1"></div>
+    <div class="circle-card"><img src="../pics/frag2.jpg" alt="Fragrance 2"></div>
+    <div class="circle-card"><img src="../pics/frag3.webp" alt="Fragrance 3"></div>
+    <div class="circle-card"><img src="../pics/frag4.webp" alt="Fragrance 4"></div>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menuList');
+      menu.classList.toggle('active');
+    }
+  </script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+    <main>
+        <div class="product-grid">
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard1.webp" alt="Floral Temptation" />
+                <h3>Floral Temptation</h3>
+                <p class="rating">★★★★★ <span>(78)</span></p>
+                <p class="price"><del>Rs. 2,690</del> Rs. 2,286.50</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard2.webp" alt="Woody Elegance" />
+                <h3>Woody Elegance</h3>
+                <p class="rating">★★★★★ <span>(56)</span></p>
+                <p class="price"><del>Rs. 2,900</del> Rs. 2,465.00</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard3.webp" alt="Citrus Spark" />
+                <h3>Citrus Spark</h3>
+                <p class="rating">★★★★★ <span>(34)</span></p>
+                <p class="price"><del>Rs. 2,980</del> Rs. 2,533.00</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard4.webp" alt="Fresh Lavender" />
+                <h3>Fresh Lavender</h3>
+                <p class="rating">★★★★★ <span>(46)</span></p>
+                <p class="price"><del>Rs. 2,600</del> Rs. 2,210.00</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard5.webp" alt="Rose Bouquet" />
+                <h3>Rose Bouquet</h3>
+                <p class="rating">★★★★★ <span>(28)</span></p>
+                <p class="price"><del>Rs. 3,150</del> Rs. 2,677.50</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard6.webp" alt="Amber Night" />
+                <h3>Amber Night</h3>
+                <p class="rating">★★★★★ <span>(39)</span></p>
+                <p class="price"><del>Rs. 2,840</del> Rs. 2,414.00</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard7.webp" alt="Ocean Breeze" />
+                <h3>Ocean Breeze</h3>
+                <p class="rating">★★★★★ <span>(43)</span></p>
+                <p class="price"><del>Rs. 2,900</del> Rs. 2,465.00</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard8.webp" alt="Jasmine Delight" />
+                <h3>Jasmine Delight</h3>
+                <p class="rating">★★★★★ <span>(65)</span></p>
+                <p class="price"><del>Rs. 3,100</del> Rs. 2,635.00</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard9.webp" alt="Vanilla Dream" />
+                <h3>Vanilla Dream</h3>
+                <p class="rating">★★★★★ <span>(54)</span></p>
+                <p class="price"><del>Rs. 2,760</del> Rs. 2,346.00</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard10.webp" alt="Cedarwood Charm" />
+                <h3>Cedarwood Charm</h3>
+                <p class="rating">★★★★★ <span>(31)</span></p>
+                <p class="price"><del>Rs. 2,920</del> Rs. 2,482.00</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard11.webp" alt="Mystic Orchid" />
+                <h3>Mystic Orchid</h3>
+                <p class="rating">★★★★★ <span>(22)</span></p>
+                <p class="price"><del>Rs. 3,000</del> Rs. 2,550.00</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="badge">Sale</span>
+                <img src="../pics/fragcard12.webp" alt="Spiced Citrus" />
+                <h3>Spiced Citrus</h3>
+                <p class="rating">★★★★★ <span>(37)</span></p>
+                <p class="price"><del>Rs. 2,850</del> Rs. 2,422.50</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+   <!-- footer -->
+
+  
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-section about">
+      <h3>Ideas</h3>
+      <p>Your trusted destination for stylish, sustainable women’s clothing crafted with care and passion.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+
+    
+      <div class="footer-section links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="./html/about.html">About Us</a></li>
+        <li><a href="./html/new arrival.html">New Arrivals </a></li>
+        <li><a href="./html/feedback.html">Feedback</a></li>
+        <li><a href="./html/signup.html">Signup</a></li>
+      </ul>
+    </div>
+
+
+    <div class="footer-section customer-service">
+      <h4>Customer Service</h4>
+      <ul>
+        <li><a href="#">Shipping & Returns</a></li>
+        <li><a href="#">Size Guide</a></li>
+        <li><a href="#">Payment Methods</a></li>
+        <li><a href="#">Order Tracking</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section newsletter">
+      <h4>Subscribe to Our Newsletter</h4>
+      <form action="#" method="post" class="newsletter-form">
+        <input type="email" name="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Ideas. All rights reserved.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
